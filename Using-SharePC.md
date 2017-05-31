@@ -2,7 +2,9 @@
 
 1. Add the 'SharePC' class file to the project.
 2. Add reference 'rdpcomapi 1.0 Type Library' from the COM tab of the reference option & add the following line in the beginning :
-````using RDPCOMAPILib;````
+````
+using RDPCOMAPILib;
+````
 
 ## Initiating Sessions and Producing Invitation String
 
