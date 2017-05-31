@@ -23,9 +23,10 @@ pc2.shareControl();
 String controlInvitation = pc2.getInvitationString(16);//this invitation allows both viewing and control
 Console.WriteLine("for control:\n"+controlInvitation);
 ````
-3. To end the connection, call the function disconnect. In case,you've shared both control & view,calling this function from server's end,stops both.
+3. To end the connection, call the function disconnect. In case,you've shared both control & view, you must call disconnect for both instances to stop both.
 ````
-pc.disconnect();
+pc1.disconnect();
+pc2.disconnect();
 ````
 ## Maximum number of clients, authentication, and invitation string.
 
@@ -39,7 +40,9 @@ String temp = pc.getUnprotectedInvitationString(16);
 ````
 ### Protected invitation
 ````
-String temp = pc.getUnprotectedInvitationString(16, "password" );
+//String "password" is the password for this connection. You can set the password as you wish.
+
+String temp = pc.getProtectedInvitationString(16, "password" ); 
 ````
-So, your client must know both the invitation string and password to connect to your pc.
+So, your client must know both the invitation string and password to connect to your pc in case of protected invitation string.
 
